@@ -22,7 +22,7 @@ This repo implements the workaround from the shared conversation: configure Code
 ## Quick Start
 
 ```bash
-git clone https://github.com/<YOUR_GH_USERNAME>/codex-opens-antigravity.git
+git clone https://github.com/grillermo/codex-opens-antigravity.git
 cd codex-opens-antigravity
 chmod +x scripts/install-macos.sh scripts/ag-windsurf-proxy.sh
 ./scripts/install-macos.sh
